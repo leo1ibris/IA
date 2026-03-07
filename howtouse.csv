@@ -1,0 +1,29 @@
+start by run the Main class
+
+Panels: from the home panel, input "E" to close the program, "V" to move to the View panel
+        "S" to save the change (or else the data will be loss), "C" to change the current set date
+        To return to the previous panel, input "R"
+
+Add a date: choice View panel by input "V", then input "A"
+            then add a general description of the task
+            input "y" for multi steps task, anything else otherwise
+            if "y", input number of steps/tasks, then repeatedly input general description for each
+            task will be added to the current set date (appear at the top of the View panel)
+
+Delete data: not yet added, can be manually delete by go to the taskList.csv file and delete the date
+             there (keep the first line or else the program will crash)
+
+Change the set date: descripted above in the Panels category
+
+Set a task complete (or opposite): from the View panel, input the number display before the date in which the task(s)
+                                   you wish to mark complete or incomplete, then the program will move to another panel
+                                   in which will display all the tasks with a correspending number for each task, input
+                                   the number infront of the task you want to make change, then it will change the stage
+                                   of the task (complete to incomplete and opposite)
+                                   if the task is multi steps, then it'll move you to another panel with all the steps
+                                   in it, each with a corresponding number, doing the same for them, this type of task
+                                   will be automatically marked complete when all the tasks/steps within it are done
+
+View mode: in the View panel, input "I" to change the view mode (default is display everything), if it's on, then the
+           program will only display the tasks that are not completed, and also hide any date with a 100% complete
+                                   
